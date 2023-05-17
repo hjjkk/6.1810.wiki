@@ -1,4 +1,4 @@
-# Welcome to the 6.1810 wiki!
+# Welcome to my 6.1810 solution wiki!
 **Add some hints of labs**
 
 **Steps you should do before coding**
