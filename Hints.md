@@ -47,7 +47,18 @@ I make implement in where syscalls enter and return.Return value is stored in tr
 User `>>` to get nth bit about a integer
 
 
-_Test trace children will be very time consuming, modify `timeout=30` in `gradelib.py` line428 to pass the grade_
+_Test trace children will be very time consuming, modify `timeout=30` in `gradelib.py,line:428` to pass the grade_
 
 
+** Sysinfo (moderate)**
 
+In this lab, add two function in `kernel/kalloc.c` and `kernel/proc.c`, don't forget add function definitions in `kernel/defs.h`
+
+When count free memory, just count the free PAGES will be fine.Although it's a coarse-grained approach.
+
+Lock is unnecessary when iterate over all procs
+
+You should use `copyout` to copy kernel data to user data.Access user-space data in kernel-space will lead to kernel trap.
+
+xv6 is written "LP64"C,which means long (L) and pointers (P) in the C programming language are 64
+bits, but int is 32-bit.So you can `uint64` to store a pointer.
