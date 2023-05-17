@@ -27,4 +27,4 @@ loop:
   I skipped this
 
 ## Lab2 Syscall
-_before you start_
+_before you start, you can learn how to use gdb from [here](https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/lec03-os-organization-and-system-calls/3.9-xv6-qi-dong-guo-cheng)_
