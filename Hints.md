@@ -34,3 +34,5 @@ You should know how a syscall originated, just read files mentioned in lab pageã
 - how does it jump into kernel?
 - how to interaction datas between user-space and kernel-space?
 - how to add my own syscall?
+
+**System call tracing (moderate)**
