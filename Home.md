@@ -9,7 +9,7 @@
 **Some skills in debuging**
 - you can read and modify test program as you want to get more error infos and cases
 - gdb commands
-- - n(next), s(step), focus, bt, b, layout...
+  - n(next), s(step), focus, bt, b, layout...
 
 
 ---
