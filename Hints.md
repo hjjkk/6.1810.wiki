@@ -2,11 +2,11 @@
 
 _In this lab you will learn base method about finishing labs, but useless for os learning_
 
-**sleep**
+**sleep**:
   you should know sleep is a systemcall, which been called from user-space to kernel space, see some codes about syscall(not necessary)
 
-**pingpong**
-  learn how to use pipe(2 fds, one used for read, another for write), read, write
+**pingpong**:
+learn how to use pipe(2 fds, one used for `read`, another for `write`), read, write
 
 **primes**
   ```
