@@ -28,3 +28,9 @@ loop:
 
 ## Lab2 Syscall
 _before you start, you can learn how to use gdb from [here](https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/lec03-os-organization-and-system-calls/3.9-xv6-qi-dong-guo-cheng)_
+
+You should know how a syscall originated, just read files mentioned in lab page。
+- where is the definition?
+- how does it jump into kernel?
+- how to interaction datas between user-space and kernel-space?
+- how to add my own syscall?
