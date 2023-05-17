@@ -4,7 +4,7 @@
 **Steps you should do before coding**
 - read xv6 handbook
 - watch video([option](https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/))
-- mentioned source code in header of lab page
+- read mentioned source code in header of lab page
 
 **Some skills in debuging**
 - you can read and modify test program as you want to get more error infos and cases
