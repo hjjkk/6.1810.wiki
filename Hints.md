@@ -38,7 +38,7 @@ You should know how a syscall originated, just read files mentioned in lab pageã
 **System call tracing (moderate)**:
 
 You should read Sections 4.3 and 4.4 of Chapter 4 about trampoline
-You should finish this function in kernel-space with small amount of coding.
+You should finish this output function in kernel-space with small amount of coding.
 
 
 I make implement in where syscalls enter and return.Return value is stored in trampoline->a0.
@@ -54,7 +54,7 @@ _Test trace children will be very time consuming, modify `timeout=30` in `gradel
 
 In this lab, add two function in `kernel/kalloc.c` and `kernel/proc.c`, don't forget add function definitions in `kernel/defs.h`
 
-When count free memory, just count the free PAGES will be fine.Although it's a coarse-grained approach.
+Just count the free PAGES and multiply by 4096KB will be fine.Although it's a coarse-grained approach.
 
 Lock is unnecessary when iterate over all procs.
 
