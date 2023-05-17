@@ -27,7 +27,7 @@ loop:
   I skipped this
 
 ## Lab2 System calls
-_before you start, you can learn how to use gdb from [here](https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/lec03-os-organization-and-system-calls/3.9-xv6-qi-dong-guo-cheng)_
+_before you start, you can learn how to use gdb in xv6 from [here](https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/lec03-os-organization-and-system-calls/3.9-xv6-qi-dong-guo-cheng)_
 
 You should know how a syscall originated, just read files mentioned in lab page。
 - where is the definition?
