@@ -39,9 +39,14 @@ You should know how a syscall originated, just read files mentioned in lab pageã
 
 You should read Sections 4.3 and 4.4 of Chapter 4 about trampoline
 You should finish this function in kernel-space with small amount of coding.
-I make implement in where syscalls enter and return.
-Return value is stored in trampoline->a0.
+
+
+I make implement in where syscalls enter and return.Return value is stored in trampoline->a0.
+
+
 User `>>` to get nth bit about a integer
+
+
 _Test trace children will be very time consuming, modify `timeout=30` in `gradelib.py` line428 to pass the grade_
 
 
