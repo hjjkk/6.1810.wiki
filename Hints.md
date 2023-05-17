@@ -8,7 +8,7 @@ _In this lab you will learn base method about finishing labs, but useless for os
 **pingpong**:
 learn how to use pipe(2 fds, one used for `read`, another for `write`), read, write
 
-**primes**
+**primes**:
   ```
 p = get a number from left neighbor
 print p
@@ -20,12 +20,10 @@ loop:
   remember to close useless `fd` after one iteration
 
 
-**find**
+**find**:
   read file system definations(file, dir), and borrow codes from `user/ls.c`
 
-**xargs**
+**xargs**:
   I skipped this
 
 ## Lab2 Syscall
-### before you start coding
-you should read
